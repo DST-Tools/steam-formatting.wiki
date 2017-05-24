@@ -12,7 +12,7 @@ For example:
 
 ### Complete Configuration
 
-You can find **EXAMPLES** here: <a href="github.com/DST-Tools/steam-formatting/tree/master/Examples">github.com/DST-Tools/steam-formatting/tree/master/Examples</a>
+You can find **EXAMPLES** here: <a href="https://github.com/DST-Tools/steam-formatting/tree/master/Examples">github.com/DST-Tools/steam-formatting/tree/master/Examples</a>
 
 	formatting.setOptions({
 		links:		{
